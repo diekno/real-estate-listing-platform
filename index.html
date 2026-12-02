@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="main-content">
+
+  
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <p class="hero-tag">Trusted Property Listings Across India</p>
+      <h1>Find Your Dream Home in India</h1>
+      <p class="hero-text">
+        Explore verified apartments, independent houses, villas and plots in Delhi, Mumbai,
+        Bengaluru, Pune and other major cities.
+      </p>
+      <a href="#properties" class="btn btn-primary">Browse Properties</a>
+    </div>
+  </section>
+
+  
+  <section class="properties-section" id="properties">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Featured Properties</h2>
+        <p>Choose a property that matches your budget, location and family needs.</p>
+      </div>
+
+      <div class="property-layout">
+
+        
+        <aside class="filters" aria-label="Property filters">
+          <h3>Filter Properties</h3>
+
+          <form class="filter-form" action="#" method="get">
+            <div class="form-group">
+              <label for="city">City</label>
+              <select id="city" name="city">
+                <option value="">All Cities</option>
+                <option value="delhi">Delhi NCR</option>
+                <option value="mumbai">Mumbai</option>
+                <option value="bengaluru">Bengaluru</option>
+                <option value="pune">Pune</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="property-type">Property Type</label>
+              <select id="property-type" name="property-type">
+                <option value="">All Types</option>
+                <option value="apartment">Apartment</option>
+                <option value="villa">Villa</option>
+                <option value="house">Independent House</option>
+                <option value="plot">Plot</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Budget</label>
+              <select id="budget" name="budget">
+                <option value="">Any Budget</option>
+                <option value="under-50">Under ₹50 Lakh</option>
+                <option value="50-100">₹50 Lakh - ₹1 Crore</option>
+                <option value="above-100">Above ₹1 Crore</option>
+              </select>
+            </div>
+
+            <fieldset class="checkbox-group">
+              <legend>Amenities</legend>
+
+              <label for="parking">
+                <input type="checkbox" id="parking" name="parking">
+                Car Parking
+              </label>
+
+              <label for="gym">
+                <input type="checkbox" id="gym" name="gym">
+                Gym
+              </label>
+
+              <label for="security">
+                <input type="checkbox" id="security" name="security">
+                24x7 Security
+              </label>
+
+              <label for="garden">
+                <input type="checkbox" id="garden" name="garden">
+                Garden
+              </label>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary btn-full">Apply Filters</button>
+          </form>
+        </aside>
+
+        
+        <div class="property-grid">
+
+          <article class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=60"
+                alt="Modern apartment building in Gurugram with balconies and green surroundings">
+              <span class="badge">For Sale</span>
+            </div>
+
+            <div class="property-details">
+              <h3>3 BHK Luxury Apartment</h3>
+              <p class="location">Sector 49, Gurugram, Haryana</p>
+
+              <ul class="property-specs">
+                <li>3 Bedrooms</li>
+                <li>3 Bathrooms</li>
+                <li>1,650 sq ft</li>
+              </ul>
+
+              <p class="price">₹1.45 Crore</p>
+
+              <div class="gallery">
+                <img
+                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=300&q=50"
+                  alt="Exterior view of Gurugram apartment">
+                <img
+                  src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=300&q=50"
+                  alt="Living room interior of a modern apartment">
+                <img
+                  src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=300&q=50"
+                  alt="Bedroom interior of a modern apartment">
+              </div>
+
+              <a href="#contact" class="btn btn-outline">Enquire Now</a>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=60"
+                alt="Independent villa with garden in Bengaluru">
+              <span class="badge">For Sale</span>
+            </div>
+
+            <div class="property-details">
+              <h3>4 BHK Independent Villa</h3>
+              <p class="location">Whitefield, Bengaluru, Karnataka</p>
+
+              <ul class="property-specs">
+                <li>4 Bedrooms</li>
+                <li>4 Bathrooms</li>
+                <li>2,800 sq ft</li>
+              </ul>
+
+              <p class="price">₹2.85 Crore</p>
+
+              <div class="gallery">
+                <img
+                  src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=300&q=50"
+                  alt="Exterior of Bengaluru villa">
+                <img
+                  src="https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?auto=format&fit=crop&w=300&q=50"
+                  alt="Modern kitchen inside villa">
+                <img
+                  src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=300&q=50"
+                  alt="Spacious bedroom inside villa">
+              </div>
+
+              <a href="#contact" class="btn btn-outline">Enquire Now</a>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=60"
+                alt="Residential apartment complex in Pune">
+              <span class="badge">For Rent</span>
+            </div>
+
+            <div class="property-details">
+              <h3>2 BHK Family Flat</h3>
+              <p class="location">Kharadi, Pune, Maharashtra</p>
+
+              <ul class="property-specs">
+                <li>2 Bedrooms</li>
+                <li>2 Bathrooms</li>
+                <li>1,100 sq ft</li>
+              </ul>
+
+              <p class="price">₹32,000 / month</p>
+
+              <div class="gallery">
+                <img
+                  src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=300&q=50"
+                  alt="Exterior of Pune apartment complex">
+                <img
+                  src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=300&q=50"
+                  alt="Bright living room in Pune flat">
+                <img
+                  src="https://images.unsplash.com/photo-1522708323590-2438b32935d8?auto=format&fit=crop&w=300&q=50"
+                  alt="Furnished bedroom in Pune flat">
+              </div>
+
+              <a href="#contact" class="btn btn-outline">Enquire Now</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="features-section">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Why Choose GharSathi?</h2>
+        <p>We make property searching simple, transparent and reliable.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">✅</span>
+          <h3>Verified Listings</h3>
+          <p>Every property is checked before it is listed on our platform.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">📍</span>
+          <h3>Prime Locations</h3>
+          <p>Find homes near metro stations, schools, hospitals, offices and markets.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🏡</span>
+          <h3>Easy Property Search</h3>
+          <p>Use filters to quickly find properties based on city, budget and type.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="contact-section" id="contact">
+    <div class="container contact-layout">
+
+      <div class="contact-info">
+        <h2>Interested in a Property?</h2>
+        <p>Fill the enquiry form and our team will contact you within 24 hours.</p>
+
+        <ul class="contact-list">
+          <li>📞 +91 98765 43210</li>
+          <li>📧 hello@gharsathi.example</li>
+          <li>📍 Connaught Place, New Delhi, India</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit mobile number" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your Requirement</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your preferred city, budget and property type" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Send Enquiry</button>
+      </form>
+
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
